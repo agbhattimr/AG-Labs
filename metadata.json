@@ -1,0 +1,6 @@
+{
+  "name": "AG Labs — Software & Systems Studio",
+  "description": "Custom web, mobile, and AI MVP architecture engineered for speed, reliability, and 100% client IP & cloud ownership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
