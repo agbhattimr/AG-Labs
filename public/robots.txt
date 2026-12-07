@@ -33,3 +33,5 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
+
+Sitemap: https://ag-labs-two.vercel.app/sitemap.xml
