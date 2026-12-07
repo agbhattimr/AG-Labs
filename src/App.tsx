@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import type { OpportunityType } from './data/architecture';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
@@ -37,6 +38,7 @@ export default function App() {
         />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
