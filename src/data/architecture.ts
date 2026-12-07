@@ -47,6 +47,24 @@ export interface OperatingPrinciple {
   summary: string;
 }
 
+export interface ArchitectureFlowStep {
+  label: string;
+  detail: string;
+}
+
+export interface ArchitecturalCaseStudy {
+  id: string;
+  index: string;
+  domain: string;
+  title: string;
+  subtitle: string;
+  problem: string;
+  architectureFlow: ArchitectureFlowStep[];
+  outcomes: string[];
+  stack: string[];
+  recommendedOpportunity: OpportunityType;
+}
+
 export const WHAT_WE_BUILD: BuildOffering[] = [
   {
     id: 'custom-mvps',
@@ -169,6 +187,116 @@ export const DISPATCH_BLUEPRINT_LAYERS: DispatchLayer[] = [
   },
 ];
 
+export const ARCHITECTURAL_CASE_STUDIES: ArchitecturalCaseStudy[] = [
+  {
+    id: 'ride-dispatch-engine',
+    index: 'Case Study 01',
+    domain: 'Real-Time Mobility & High-Concurrency Systems',
+    title: 'Real-Time Ride-Dispatch & Geospatial Matching Engine',
+    subtitle:
+      'Sub-second driver matching, atomic race-condition locks, and cost-controlled mapping on Flutter, Next.js, Node.js/TypeScript, Redis, and PostgreSQL/PostGIS.',
+    problem:
+      'On-demand dispatch MVPs fail due to double-booking race conditions, expensive uncached mapping/distance calls, and brittle location/trip state sync across clients.',
+    architectureFlow: [
+      {
+        label: 'Clients',
+        detail:
+          'Flutter mobile app (iOS & Android, 3–5s location heartbeats & trip lifecycle), Next.js rider web app, and Next.js dispatch/admin console.',
+      },
+      {
+        label: 'Gateway',
+        detail:
+          'Node.js + TypeScript REST/GraphQL APIs paired with WebSockets (WSS) for low-latency location streaming and event fan-out.',
+      },
+      {
+        label: 'Hot Matching Layer',
+        detail:
+          'Redis geospatial indexing (GEOADD / GEORADIUS), atomic SET NX locks for exclusive driver assignment, and Pub/Sub channels.',
+      },
+      {
+        label: 'Durable Store & Integrations',
+        detail:
+          'PostgreSQL + PostGIS for ACID trip ledgers, surge zones, and geofence polygons; Stripe Connect for split payouts; Google Maps / Mapbox used selectively with caching and batching.',
+      },
+    ],
+    outcomes: [
+      'Eliminates concurrent driver double-claims with atomic assignment locks.',
+      'Keeps high-frequency GPS churn off primary relational tables.',
+      'Protects unit economics with selective, cached mapping calls as trip volume scales.',
+    ],
+    stack: ['Flutter', 'Next.js', 'Node.js / TypeScript', 'Redis', 'PostgreSQL / PostGIS', 'Stripe Connect'],
+    recommendedOpportunity: 'Backend/System Architecture',
+  },
+  {
+    id: 'sartor-operations',
+    index: 'Case Study 02',
+    domain: 'Multi-Sided Commerce & Operational Workflows',
+    title: 'Sartor — Multi-Sided Commerce & Bespoke Operations Platform',
+    subtitle:
+      'Role-based workflows connecting tailors, designers, and customers with structured measurement profiles, order lifecycles, and operational visibility.',
+    problem:
+      'Bespoke and custom-order operations break down when measurements, alterations, production stages, and customer updates live in scattered chats or spreadsheets.',
+    architectureFlow: [
+      {
+        label: 'Multi-Role Surfaces',
+        detail:
+          'Dedicated flows for customers, tailoring/production operators, and catalog/order management built with Flutter and Next.js.',
+      },
+      {
+        label: 'State & Workflow Model',
+        detail:
+          'Explicit order states (measurement profile → production stage → quality check → fulfillment/delivery) backed by relational PostgreSQL schemas and auditability.',
+      },
+      {
+        label: 'Operational Clarity',
+        detail:
+          'Clear handoffs between storefront discovery, custom specifications, and order fulfillment without manual guesswork.',
+      },
+    ],
+    outcomes: [
+      'Standardizes custom order specifications across customer and atelier touchpoints.',
+      'Reduces status-check bottlenecks across cutting, fitting, and fulfillment stages.',
+      'Scales cleanly from single-storefront operations to multi-role workflows.',
+    ],
+    stack: ['Flutter', 'Next.js', 'Node.js / TypeScript', 'PostgreSQL', 'Role-Based Workflows'],
+    recommendedOpportunity: 'Web/Mobile MVP',
+  },
+  {
+    id: 'bookos-decision-vault',
+    index: 'Case Study 03',
+    domain: 'Local-First Knowledge & Applied AI Systems',
+    title: 'BookOS — Local-First AI Decision Vault & Reasoning System',
+    subtitle:
+      'Turning books, mental models, and personal blind spots into structured, local-first decision frameworks without bloated cloud dependencies.',
+    problem:
+      'Standard note apps and generic chat threads scatter insights across disconnected notes and lose context when making high-stakes decisions.',
+    architectureFlow: [
+      {
+        label: 'Local-First Foundation',
+        detail:
+          'Prioritizes local-first storage and fast retrieval so personal frameworks and decision logs remain responsive, private, and portable.',
+      },
+      {
+        label: 'Structured Decision Layer',
+        detail:
+          'Organizes frameworks, trade-offs, and post-decision reviews into reusable schemas rather than flat unstructured text dumps.',
+      },
+      {
+        label: 'AI Synthesis Pipeline',
+        detail:
+          'Pairs structured retrieval with grounded LLM prompts so recommendations reference explicit principles and blind spots instead of generic fluff.',
+      },
+    ],
+    outcomes: [
+      'Bridges reading and synthesis with structured, real-world decision execution.',
+      'Keeps user data ownership and privacy front and center via local-first custody.',
+      'Demonstrates practical, deterministic AI product engineering without cloud bloat.',
+    ],
+    stack: ['TypeScript', 'Next.js', 'Local-First Storage', 'Structured AI Synthesis'],
+    recommendedOpportunity: 'AI Tool/Workflow',
+  },
+];
+
 export const OPERATING_PRINCIPLES: OperatingPrinciple[] = [
   {
     index: '01',
@@ -190,5 +318,7 @@ export const OPERATING_PRINCIPLES: OperatingPrinciple[] = [
   },
 ];
 
+export const SITE_URL = 'https://aglabspk.vercel.app/';
 export const CONTACT_EMAIL = 'brandagagency@gmail.com';
 export const WHATSAPP_URL = 'https://wa.me/923333231119';
+

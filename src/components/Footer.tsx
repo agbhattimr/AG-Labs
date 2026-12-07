@@ -30,6 +30,9 @@ export function Footer() {
             <a href="#portfolio" className="transition-colors hover:text-white">
               Portfolio
             </a>
+            <a href="#case-studies" className="transition-colors hover:text-white">
+              Case Studies
+            </a>
             <a href="#process" className="transition-colors hover:text-white">
               Process
             </a>
