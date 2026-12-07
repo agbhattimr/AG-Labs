@@ -1,6 +1,6 @@
 # AG Labs
 
-> AG Labs (`https://ag-labs-two.vercel.app`) is a software and systems studio building custom web platforms, cross-platform mobile apps, SaaS products, marketplaces, real-time backends, and AI-powered workflows/MVPs with milestone-based delivery and 100% client IP and cloud ownership.
+> AG Labs (`https://aglabspk.vercel.app`) is a software and systems studio building custom web platforms, cross-platform mobile apps, SaaS products, marketplaces, real-time backends, and AI-powered workflows/MVPs with milestone-based delivery and 100% client IP and cloud ownership.
 
 ## Core Capabilities
 - Custom MVPs: Production v1 products scoped around core user value, built for rapid launch and clean engineering hand-off.
@@ -27,14 +27,14 @@
 - Direct senior engineering execution with zero agency bloat, middle-management overhead, or profit-sharing traps.
 
 ## Canonical URLs & Discovery
-- Website: https://ag-labs-two.vercel.app/
-- Capabilities & Core Stack: https://ag-labs-two.vercel.app/#capabilities
-- Portfolio & Flagship Builds: https://ag-labs-two.vercel.app/#portfolio
-- Process & Principles: https://ag-labs-two.vercel.app/#process
-- Scope a Build: https://ag-labs-two.vercel.app/#scope
-- XML Sitemap: https://ag-labs-two.vercel.app/sitemap.xml
-- Robots Policy: https://ag-labs-two.vercel.app/robots.txt
-- LLM Summary: https://ag-labs-two.vercel.app/llms.txt
+- Website: https://aglabspk.vercel.app/
+- Capabilities & Core Stack: https://aglabspk.vercel.app/#capabilities
+- Portfolio & Flagship Builds: https://aglabspk.vercel.app/#portfolio
+- Process & Principles: https://aglabspk.vercel.app/#process
+- Scope a Build: https://aglabspk.vercel.app/#scope
+- XML Sitemap: https://aglabspk.vercel.app/sitemap.xml
+- Robots Policy: https://aglabspk.vercel.app/robots.txt
+- LLM Summary: https://aglabspk.vercel.app/llms.txt
 
 ## Direct Contact
 - Email: brandagagency@gmail.com
