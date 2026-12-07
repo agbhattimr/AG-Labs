@@ -130,7 +130,11 @@ export function ScopingSection({
   };
 
   return (
-    <section id="scope" className="bg-[#090D16] py-20 sm:py-24">
+    <section
+      id="scope"
+      aria-labelledby="scope-heading"
+      className="bg-[#090D16] py-20 sm:py-24"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Direct Engineering Desk (Email + WhatsApp) & Track Preview */}
@@ -139,7 +143,10 @@ export function ScopingSection({
               <p className="text-sm font-medium text-[#38BDF8]">
                 Scope a Build
               </p>
-              <h2 className="font-display mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl [text-wrap:balance]">
+              <h2
+                id="scope-heading"
+                className="font-display mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl [text-wrap:balance]"
+              >
                 Let&apos;s Scope Your Next Product
               </h2>
               <p className="mt-4 text-base leading-relaxed text-slate-300">

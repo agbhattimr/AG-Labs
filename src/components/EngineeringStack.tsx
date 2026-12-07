@@ -4,6 +4,7 @@ export function EngineeringStack() {
   return (
     <section
       id="capabilities"
+      aria-labelledby="capabilities-heading"
       className="border-b border-[#1E293B] bg-[#090D16] py-20 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -12,7 +13,10 @@ export function EngineeringStack() {
             <p className="text-sm font-medium text-[#38BDF8]">
               Capabilities &amp; Core Stack
             </p>
-            <h2 className="font-display mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl [text-wrap:balance]">
+            <h2
+              id="capabilities-heading"
+              className="font-display mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl [text-wrap:balance]"
+            >
               Adaptable Architecture Tailored to Your Product
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-300">

@@ -9,6 +9,7 @@ export function HeroSection({ onScopeClick }: HeroSectionProps) {
   return (
     <section
       id="top"
+      aria-labelledby="hero-heading"
       className="relative overflow-hidden border-b border-[#1E293B] bg-[#090D16]"
     >
       {/* Subtle Architectural Grid & Ambient Glow */}
@@ -31,7 +32,10 @@ export function HeroSection({ onScopeClick }: HeroSectionProps) {
               <span>100% Client IP &amp; Cloud Ownership</span>
             </p>
 
-            <h1 className="font-display max-w-2xl text-[clamp(2.25rem,4vw,3.75rem)] font-semibold leading-[1.08] tracking-tight text-white [text-wrap:balance]">
+            <h1
+              id="hero-heading"
+              className="font-display max-w-2xl text-[clamp(2.25rem,4vw,3.75rem)] font-semibold leading-[1.08] tracking-tight text-white [text-wrap:balance]"
+            >
               Custom Web, Mobile &amp; AI MVP Architecture for Founders
             </h1>
 

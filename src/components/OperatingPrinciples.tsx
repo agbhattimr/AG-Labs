@@ -4,12 +4,16 @@ export function OperatingPrinciples() {
   return (
     <section
       id="process"
+      aria-labelledby="process-heading"
       className="border-b border-[#1E293B] bg-[#090D16] py-20 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="text-sm font-medium text-[#38BDF8]">Process &amp; Principles</p>
-          <h2 className="font-display mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl [text-wrap:balance]">
+          <h2
+            id="process-heading"
+            className="font-display mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl [text-wrap:balance]"
+          >
             Built for Founder Velocity &amp; Full Autonomy
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-300">

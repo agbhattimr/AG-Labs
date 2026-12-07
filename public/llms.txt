@@ -1,0 +1,23 @@
+# AG Labs
+
+> Software & Systems Studio building custom web platforms, cross-platform mobile apps, SaaS products, marketplaces, real-time backends, and AI-powered workflows/MVPs with milestone-based delivery and 100% client IP and cloud ownership.
+
+## Core Services & Capabilities
+- Custom MVPs: Production v1 products scoped around core user value, built for rapid launch and clean engineering hand-off.
+- Web & Mobile Apps: Next.js web platforms, SaaS dashboards, and single-codebase Flutter iOS & Android applications.
+- Real-Time & Scalable Backends: Typed Node.js / TypeScript APIs and WebSocket gateways backed by PostgreSQL / PostGIS and Redis.
+- AI Workflows & Automation: Deterministic LLM pipelines, document extraction, local-first knowledge tools, and internal operations automation.
+
+## Selected Builds & Reference Blueprints
+- Sartor: Custom tailoring and multi-sided commerce/operations platform with digital measurement workflows and stage-gated order management.
+- BookOS: Local-first AI decision vault turning books, mental frameworks, and operational blind spots into structured, searchable action.
+- Real-Time Dispatch Blueprint: Optional 4-layer reference architecture (Flutter + Next.js, Node.js WebSockets, Redis Geospatial + Atomic SET NX Locks, PostgreSQL/PostGIS + Stripe Connect) for on-demand and high-concurrency systems.
+
+## Delivery Model
+- Milestone-driven staging demos shipped weekly against clear technical deliverables.
+- 100% client ownership of GitHub repositories, cloud infrastructure, databases, and API keys from day one.
+- Direct senior engineering execution with zero agency bloat, middle-management overhead, or profit-sharing traps.
+
+## Contact
+- Email: brandagagency@gmail.com
+- WhatsApp: https://wa.me/923333231119
